@@ -1,0 +1,10 @@
+transformers
+torch
+accelerate
+sentence-transformers
+numpy
+matplotlib
+scikit-learn
+langchain-core
+psycopg2-binary
+pgvector
